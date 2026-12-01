@@ -1,7 +1,7 @@
 # Feature 02 — Gift subscriptions
 
-**Owner:** _TBD (member 2)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Nahda Amalia
+**Priority:** Must
 
 ## Problem
 
@@ -9,7 +9,7 @@ People want to give Brewly as a present, but today a subscription can only be bo
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+We can ask them to create a subscription purchase by themselves then we help them finish the payment. By that, we can still give Brewly as a present to people we care :)
 
 ## How we'll know it worked
 
