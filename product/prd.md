@@ -34,9 +34,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 3 — Gift buyer
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: 123123
+- I want to: 1231212
+- So that: 123213
 
 ### Story 4 — Local roaster (supplier side)
 
