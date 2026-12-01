@@ -22,15 +22,15 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 1 — First-time subscriber
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: customer
+- I want to: Subscribe to the system while enjoying my first time free 1 month trial
+- So that: can try the product first before I commit to anything
 
 ### Story 2 — Busy professional
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: recreational diver
+- I want to: have a lot of money 
+- So that: I can sign up for instructor diving course
 
 ### Story 3 — Gift buyer
 
