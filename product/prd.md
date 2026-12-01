@@ -28,9 +28,9 @@ In Act 3, fill in only your own story — leave the others alone.
 
 ### Story 2 — Busy professional
 
-- As a: _TBD_
-- I want to: _TBD_
-- So that: _TBD_
+- As a: recreational diver
+- I want to: have a lot of money 
+- So that: I can sign up for instructor diving course
 
 ### Story 3 — Gift buyer
 
