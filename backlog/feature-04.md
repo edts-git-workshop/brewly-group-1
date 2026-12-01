@@ -1,7 +1,7 @@
 # Feature 04 — Brewing guides
 
-**Owner:** _TBD (member 4)_
-**Priority:** _TBD (Must / Should / Could)_
+**Owner:** Liony
+**Priority:** Could
 
 ## Problem
 
@@ -9,8 +9,8 @@ New subscribers receive specialty beans but don't know how to brew them well, an
 
 ## Proposed solution
 
-_TBD — describe in 2–3 sentences._
+Test isi proposed solution
 
 ## How we'll know it worked
 
-_TBD — one measurable success metric._
+It could be worked
